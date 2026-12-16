@@ -1,11 +1,11 @@
 import { z } from 'zod';
 
 export const branches = [
-  { id: 'baruga', name: 'Baruga', city: 'Kendari', phone: '0813-6715-5000', address: '' },
-  { id: 'abunawas', name: 'Abunawas', city: 'Kendari', phone: '0811-1110-3337', address: '' },
-  { id: 'sao-sao', name: 'Sao-sao', city: 'Kendari', phone: '0822-2311-2353', address: '' },
-  { id: 'bypass', name: 'Bypass', city: 'Kendari', phone: '0812-4333-3153', address: '' },
-  { id: 'manado', name: 'Manado', city: 'Manado', phone: '0812-7094-3777', address: '' },
+  { id: 'baruga', name: 'Baruga', city: 'Kendari', phone: '0813-6715-5000', address: '', mapsUrl: 'https://maps.app.goo.gl/MhjRgos4NB7qmhS96?g_st=aw' },
+  { id: 'abunawas', name: 'Abunawas', city: 'Kendari', phone: '0811-1110-3337', address: '', mapsUrl: 'https://maps.app.goo.gl/azefZkkMSLfPYL78A' },
+  { id: 'sao-sao', name: 'Sao-sao', city: 'Kendari', phone: '0822-2311-2353', address: '', mapsUrl: 'https://maps.app.goo.gl/UXZk2HU7y4Qkn8Uf8?g_st=aw' },
+  { id: 'bypass', name: 'Bypass', city: 'Kendari', phone: '0812-4333-3153', address: '', mapsUrl: 'https://maps.app.goo.gl/3U2LE3hqDShMKqfp9' },
+  { id: 'manado', name: 'Manado', city: 'Manado', phone: '0812-7094-3777', address: '', mapsUrl: 'https://maps.app.goo.gl/3NFvUyRpPE52eRCx9?g_st=aw' },
 ];
 export type Branch = (typeof branches)[number];
 export function whatsappUrl(phone: string, message: string) {
